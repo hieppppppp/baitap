@@ -1,0 +1,9 @@
+mkdir git-lab
+mkdir -p git-lab
+cd git-lab
+git  --version
+git config --global user.name  "HIEP"
+git config --global user.gmail "ngochiep56713@gmail.com"
+git config --list
+cd git-lab
+ls -a
